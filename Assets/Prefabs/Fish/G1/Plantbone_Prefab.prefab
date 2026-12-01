@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 2a5956a3214ff8c41b14292f3d977a7d, type: 3}
   counter: {fileID: 512199620297936883, guid: 57b1ff391429a754a881f7351c5fa110, type: 3}
   fishName: Plantbone
-  zinger: 
+  zinger: Where's the rest of it...?
   minQTE: 1
   maxQTE: 3

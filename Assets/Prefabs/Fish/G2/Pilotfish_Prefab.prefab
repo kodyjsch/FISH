@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 267f6c378406a0a409fb3c3dfefa628c, type: 3}
   counter: {fileID: 6040869602721056723, guid: 672c0fc66887d464bad04598c57fe249, type: 3}
   fishName: Pilotfish
-  zinger: 
+  zinger: Climbing to altitudes as high as 6 feet above sea level!
   minQTE: 5
   maxQTE: 7

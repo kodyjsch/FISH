@@ -9,4 +9,18 @@ public class OpenGame : MonoBehaviour
     {
         SceneManager.LoadScene("Island");
     }
+
+    public void Endless()
+    {
+
+    }
+    public void credits()
+    {
+
+    }
+
+    public void die()
+    {
+        Application.Quit();
+    }
 }

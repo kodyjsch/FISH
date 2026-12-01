@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class FishList : MonoBehaviour
 {
@@ -44,6 +45,8 @@ public class FishList : MonoBehaviour
     private GameObject bossMechanics;
 
     private MechFinder mF;
+
+    public int GameStatus = 0;
 
     [Header("Shop Variables")]
 
@@ -110,7 +113,20 @@ public class FishList : MonoBehaviour
 
         if(trigger == true)
         {
-            if (day2 == true)
+            if(bossDialogue == false)
+            {
+                if(GameStatus == 1)
+                {
+                    GameStatus = 0;
+                    SceneManager.LoadScene("Game Over");
+
+                } else if(GameStatus == 2)
+                {
+                    SceneManager.LoadScene("Win");
+                }
+                               
+
+            } else if (day2 == true)
             {
                 bossDialogue = false;
             }

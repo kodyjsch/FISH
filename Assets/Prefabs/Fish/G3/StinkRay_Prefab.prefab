@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: c765c7d52878bda4e81888c3ae2ea314, type: 3}
   counter: {fileID: 2919694277832046284, guid: a7023d3709ac43547ad06779b4a58b61, type: 3}
   fishName: Stinkray
-  zinger: 
+  zinger: "Purchase the Smellivision DLC\u2122 to get a whiff!"
   minQTE: 7
   maxQTE: 9

@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 76623a05472d24c49bb791e43a3987da, type: 3}
   counter: {fileID: 6440726022811810032, guid: 5e13ae1cc3b24594abd431ea92d778a7, type: 3}
   fishName: Crayon Fish
-  zinger: 
+  zinger: A perfect tool to help your creativity run wild.
   minQTE: 3
   maxQTE: 5

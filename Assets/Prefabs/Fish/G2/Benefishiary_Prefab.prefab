@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 7b9e21ca924490042a017b887add32b0, type: 3}
   counter: {fileID: 9094786495922452336, guid: 4c9bc643938090d4ab2ce54668f9a977, type: 3}
   fishName: BeneFISHiary
-  zinger: 
+  zinger: The deed to the shack is in good hands..? Good fins?
   minQTE: 5
   maxQTE: 7

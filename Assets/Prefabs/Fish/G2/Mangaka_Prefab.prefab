@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 168bd0771ac77b743a0813cf224f2275, type: 3}
   counter: {fileID: 4845266477005452130, guid: 1cfe4c40f5936cb46aac2eca392ba7cc, type: 3}
   fishName: Mangaka Fish
-  zinger: 
+  zinger: Daga kotowaru!
   minQTE: 5
   maxQTE: 7

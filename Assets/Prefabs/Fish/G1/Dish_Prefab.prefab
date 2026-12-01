@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 8e01e792199aa7b43852e9e7d053fe43, type: 3}
   counter: {fileID: 5188680229890573909, guid: 94f45e94a47eb12459178d3c9daa55cd, type: 3}
   fishName: Dish
-  zinger: 
+  zinger: It's finner time!
   minQTE: 3
   maxQTE: 5

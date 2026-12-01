@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: d71f8955b8eed864990150aa775d0c0f, type: 3}
   counter: {fileID: 8377143313227485876, guid: cc2f4697ddc3b474c9d702c8777d5c22, type: 3}
   fishName: Peppermint Fish
-  zinger: Would this give you fresh breath or fish breath?
+  zinger: A festive, fishtive treat.
   minQTE: 3
   maxQTE: 5

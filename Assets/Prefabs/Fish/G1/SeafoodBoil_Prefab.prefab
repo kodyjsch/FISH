@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 64fe1ac631417eb40a7be6f40ba405cc, type: 3}
   counter: {fileID: 8509429700865922467, guid: 938b7a58312a2044f8adb6797243087f, type: 3}
   fishName: Seafood Boil
-  zinger: 
+  zinger: Don't forget a bib and some gloves, things are about to get messy.
   minQTE: 5
   maxQTE: 7

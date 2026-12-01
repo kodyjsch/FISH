@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: f86833fc8952c8744975cae7c333e3ea, type: 3}
   counter: {fileID: 7175641231647102421, guid: 2784bb0b3ed3cbc4dba29708b59136a4, type: 3}
   fishName: Sunset Guppy
-  zinger: 
+  zinger: I like long walks and sunsets on the guppy.
   minQTE: 3
   maxQTE: 5

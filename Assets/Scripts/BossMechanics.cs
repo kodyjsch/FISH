@@ -5,12 +5,15 @@ using TMPro;
 using Unity.VisualScripting;
 using UnityEngine.PlayerLoop;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class BossMechanics : MonoBehaviour
 {
     [SerializeField] private float timeLeft = 91f;
     [SerializeField] private TextMeshProUGUI UItimer;
     [SerializeField] private TextMeshProUGUI fishCount;
+    [SerializeField] private Image mermanSprite;
+    [SerializeField] private Sprite[] mermanSprites;
     public GameObject[] fullHearts;
     public GameObject[] brokenHearts;
     private int lifeLeft = 0;
@@ -18,9 +21,14 @@ public class BossMechanics : MonoBehaviour
 
     private FishList fL;
 
+    [SerializeField] private TextAsset loseGloat;
+    [SerializeField] private TextAsset winDespair;
+    private DialogueManager dM;
+
     private void Start()
     {
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
+        dM = GameObject.FindWithTag("list").GetComponent<DialogueManager>();
     }
 
     private void Update()
@@ -68,16 +76,20 @@ public class BossMechanics : MonoBehaviour
     {
         GameObject caster = GameObject.FindWithTag("caster");
         caster.SetActive(false);
+        mermanSprite.sprite = mermanSprites[0];
         yield return new WaitForSeconds(3.0f);
-        SceneManager.LoadScene("Game Over");
+        dM.EnterDialogue(loseGloat);
+        fL.GameStatus = 1;
     }
 
     IEnumerator WinGame()
     {
         GameObject caster = GameObject.FindWithTag("caster");
         caster.SetActive(false);
+        mermanSprite.sprite = mermanSprites[1];
         yield return new WaitForSeconds(3.0f);
-        SceneManager.LoadScene("Win");
+        dM.EnterDialogue(winDespair);
+        fL.GameStatus = 2;
     }
 
 

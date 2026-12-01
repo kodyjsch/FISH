@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: bfc046c8f98bfc9438c97a65b5ae0a1b, type: 3}
   counter: {fileID: 956954299515865278, guid: 112e47934eee7ac40b8bd18fe0273fb3, type: 3}
   fishName: Sheepshead Fish
-  zinger: 
+  zinger: What big teeth you have, my dear...
   minQTE: 7
   maxQTE: 9

@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 89a49a79bdba3db40a5f0688f4787ba4, type: 3}
   counter: {fileID: 4398244053519953312, guid: 486fb2626f54111458e5e7a749fb5eb8, type: 3}
   fishName: Scaly Pothos
-  zinger: 
+  zinger: You found me, boohoo...
   minQTE: 1
   maxQTE: 3

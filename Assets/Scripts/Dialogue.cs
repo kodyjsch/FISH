@@ -24,6 +24,8 @@ public class DialogueManager : MonoBehaviour
     private bool isPlaying;
     private static DialogueManager instance;
 
+    private Animator spriteBounce;
+
     private void Awake()
     {
         instance = this;
@@ -51,6 +53,8 @@ public class DialogueManager : MonoBehaviour
         {
             DialoguePanel = GameObject.FindWithTag("dialogue");
             dialogueText = GameObject.FindWithTag("text").GetComponent<TextMeshProUGUI>();
+
+            spriteBounce = DialoguePanel.GetComponentInChildren<Animator>();
 
             choices[0] = GameObject.FindWithTag("c1");
             choices[1] = GameObject.FindWithTag("c2");
@@ -82,6 +86,7 @@ public class DialogueManager : MonoBehaviour
 
         if (Input.GetButtonDown("Submit"))
         {
+            spriteBounce.SetTrigger("Bounce");
             ContinueStory();
         }
     }
@@ -94,6 +99,7 @@ public class DialogueManager : MonoBehaviour
 
         pM.Pause(false);
         pM.dialogue = true;
+        spriteBounce.SetTrigger("Bounce");
 
         ContinueStory();
 

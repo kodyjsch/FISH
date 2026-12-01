@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 976c33c7cb80e0643adb8d9d7486ad1b, type: 3}
   counter: {fileID: 202308614073581990, guid: 8d712d7cdfe6f074a908496e32fab91e, type: 3}
   fishName: Tully Jr.
-  zinger: 
+  zinger: Please, Tullimonstrum was my father. Call me Tully.
   minQTE: 3
   maxQTE: 5

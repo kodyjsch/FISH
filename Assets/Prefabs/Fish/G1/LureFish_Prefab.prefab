@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 93afbe345c46dad449184ce04facbd30, type: 3}
   counter: {fileID: 662246068676571668, guid: 5504c794c96d30e469b2a2473722e8fa, type: 3}
   fishName: Lure Fish
-  zinger: TBA
+  zinger: Did anything even bite?
   minQTE: 1
   maxQTE: 3

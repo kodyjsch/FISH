@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 4edf536b6550d1f4da76a6ddf15d4ab5, type: 3}
   counter: {fileID: 8947649925532025473, guid: b31c7e93997239241a6d9e21abb94794, type: 3}
   fishName: Lovester
-  zinger: 
+  zinger: This crustacean has a crushtacean!
   minQTE: 5
   maxQTE: 7

@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 8cc8f359140205942a62b19037837310, type: 3}
   counter: {fileID: 202308614073581990, guid: 5028665997f167946a883db39809b1e7, type: 3}
   fishName: Hampster Fish
-  zinger: 
+  zinger: Hamster noise..??
   minQTE: 3
   maxQTE: 5

@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 15c98717fa874bd44bf02fe1d1ea8eb1, type: 3}
   counter: {fileID: 9139300806262892853, guid: 6d6aaa04ba996d0488af3aaa56001036, type: 3}
   fishName: Kissing Fish
-  zinger: 
+  zinger: Mmmmmmmmmmmmmmmmmmmmwah!
   minQTE: 3
   maxQTE: 5

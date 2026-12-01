@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 8497b0af0e58eee488646e6e5a0c5170, type: 3}
   counter: {fileID: 4678855240060557830, guid: d807f5caccc38dc48a13c855f852ae20, type: 3}
   fishName: Catfish
-  zinger: 
+  zinger: Mrow :3
   minQTE: 3
   maxQTE: 5

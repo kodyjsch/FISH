@@ -828,73 +828,73 @@ MonoBehaviour:
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: 8e01e792199aa7b43852e9e7d053fe43, type: 3}
   - FishName: Kissing Fish
-    FishZinger: Mmmmmmmmmwah!
+    FishZinger: Mmmmmmmmmmmmmmmmmmmmwah!
     credit: Created by Kody Schweitzer
     fishL: {fileID: 21300000, guid: 51f4bf37f42dc9449b4da154a3ec5af3, type: 3}
     fishR: {fileID: 21300000, guid: 15c98717fa874bd44bf02fe1d1ea8eb1, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Le Grand Poisson
-    FishZinger: Now with human legs!
+    FishZinger: "Un sacr\xE9 gaillard, dis donc!!!"
     credit: Created by Annette Z.C. Foreman
     fishL: {fileID: 21300000, guid: cb28790aee066004db13af1532fba411, type: 3}
     fishR: {fileID: 21300000, guid: 7d77211b20e312a4e8b0c0fd139d520b, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Lovester
-    FishZinger: Now with human legs!
+    FishZinger: This crustacean has a crushtacean!
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 5d09bb983e655434e87c7a71593e6ab1, type: 3}
     fishR: {fileID: 21300000, guid: 4edf536b6550d1f4da76a6ddf15d4ab5, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Lure Fish
-    FishZinger: Now with human legs!
+    FishZinger: Did anything even bite?
     credit: Created by Sophia Strong
     fishL: {fileID: 21300000, guid: ae80e0aebeac3774aadb6f2c5f8f1295, type: 3}
     fishR: {fileID: 21300000, guid: 93afbe345c46dad449184ce04facbd30, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Plantbone
-    FishZinger: Now with human legs!
+    FishZinger: Where's the rest of it...?
     credit: Created by EMC
     fishL: {fileID: 21300000, guid: 1af700ee9f27eae448909e880bde5f8f, type: 3}
     fishR: {fileID: 21300000, guid: 2a5956a3214ff8c41b14292f3d977a7d, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Quetzal Koi
-    FishZinger: Now with human legs!
+    FishZinger: If fish go blub, and birds go chirp, does this go blirp?
     credit: Created by Eloise Lynn
     fishL: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: 25ee70379065f0443b10b91d298403a3, type: 3}
   - FishName: Scaly Pothos
-    FishZinger: Now with human legs!
+    FishZinger: You found me, boohoo...
     credit: Created by Gabrielle Roesch
     fishL: {fileID: 21300000, guid: d81bde1ad3dc7f94d8c0f8baf1c3f801, type: 3}
     fishR: {fileID: 21300000, guid: 89a49a79bdba3db40a5f0688f4787ba4, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Seafood Boil
-    FishZinger: Now with human legs!
+    FishZinger: Don't forget a bib and some gloves, things are about to get messy.
     credit: Created by Sam
     fishL: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: 64fe1ac631417eb40a7be6f40ba405cc, type: 3}
   - FishName: Shoefish
-    FishZinger: Now with human legs!
+    FishZinger: So THAT'S where my other shoe went!
     credit: Created by Nessa Rutherford
     fishL: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: 4f0b802ee90122f4d96e65103e377a5a, type: 3}
   - FishName: Sunset Guppy
-    FishZinger: Now with human legs!
+    FishZinger: I like long walks and sunsets on the guppy.
     credit: Created by Nicky Nead
     fishL: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: f86833fc8952c8744975cae7c333e3ea, type: 3}
   - FishName: Tully Jr
-    FishZinger: 
+    FishZinger: Please, Tullimonstrum was my father. Call me Tully.
     credit: Created by Annette Z.C. Foreman
     fishL: {fileID: 21300000, guid: fb70450b290fee94fb6aa2220004d180, type: 3}
     fishR: {fileID: 21300000, guid: 976c33c7cb80e0643adb8d9d7486ad1b, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Benefishiary
-    FishZinger: Don't worry, the shack is in good hands! (Fins?)
+    FishZinger: The deed to the shack is in good hands..? Good fins?
     credit: Created by Charleigh Bradfield
     fishL: {fileID: 21300000, guid: a79cab2e87066fa479cec49349024402, type: 3}
     fishR: {fileID: 21300000, guid: 7b9e21ca924490042a017b887add32b0, type: 3}
@@ -906,13 +906,13 @@ MonoBehaviour:
     fishR: {fileID: 21300000, guid: 18931026c93aaf04199469e521a1c839, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Chatfish
-    FishZinger: Chat, is this real?
+    FishZinger: You interrupted his game!! His 3000 hour winning streak!!
     credit: Created by Kody Schweitzer
     fishL: {fileID: 21300000, guid: 5db1bf3b29d86654b82e780f387f1615, type: 3}
     fishR: {fileID: 21300000, guid: fac0b2029c0b59d4b86f07949cf03063, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Crayon Fish
-    FishZinger: 
+    FishZinger: A perfect tool to help your creativity run wild.
     credit: Created by Sam
     fishL: {fileID: 21300000, guid: 62243aa1e3052b74a90dbbda89146aad, type: 3}
     fishR: {fileID: 21300000, guid: 76623a05472d24c49bb791e43a3987da, type: 3}
@@ -924,133 +924,133 @@ MonoBehaviour:
     fishR: {fileID: 21300000, guid: 21ad12fbe3175c14399e764819665477, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Deputy Strider
-    FishZinger: This
+    FishZinger: This pond ain't big enough fer the two of us...
     credit: Created by Devon Williams
     fishL: {fileID: 21300000, guid: b1cf6d8456c8e1b4c96d692010540fed, type: 3}
     fishR: {fileID: 21300000, guid: 6be9d0b6d0f8b504e820de491e975344, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Dogfish
-    FishZinger: Woof!
+    FishZinger: Woof :D
     credit: Created by Charleigh Bradfield
     fishL: {fileID: 21300000, guid: 8b1b0328eed105249bc71fdc37ac9684, type: 3}
     fishR: {fileID: 21300000, guid: 5cbb263815c943b4398e372167e4808f, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Hampster Fish
-    FishZinger: Now with human legs!
+    FishZinger: Hamster noise..??
     credit: Created by SoySauceHa
     fishL: {fileID: 21300000, guid: 73997ff7a9d8ecc4d84c204ac33a9698, type: 3}
     fishR: {fileID: 21300000, guid: 8cc8f359140205942a62b19037837310, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Lance Bass
-    FishZinger: buoy
+    FishZinger: It ain't no lie, baby, buoy, buoy, buoy!
     credit: Created by Beth and Jason Schweitzer
     fishL: {fileID: 21300000, guid: c8447512c4f8e7a41b5ca9190ce8c485, type: 3}
     fishR: {fileID: 21300000, guid: cd1591d84b0b8da47adfb2aa61495c8f, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Mangaka Fish
-    FishZinger: Legally distinct
+    FishZinger: Daga kotowaru!
     credit: Created by Katsukiwi
     fishL: {fileID: 21300000, guid: e5e5f13be34561643ab04e71c02e2646, type: 3}
     fishR: {fileID: 21300000, guid: 168bd0771ac77b743a0813cf224f2275, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Monarch Butterfish
-    FishZinger: 
+    FishZinger: When fish fly!
     credit: Created by Nessa Rutherford
     fishL: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishR: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
     fishC: {fileID: 21300000, guid: 8b139b4e830032d4d9d08e28700ad1e9, type: 3}
   - FishName: Peppermint Fish
-    FishZinger: 
+    FishZinger: A festive, fishtive treat.
     credit: Created by Abby Wignall
     fishL: {fileID: 21300000, guid: b96b8042b43b9954793a3efe5ccea4f9, type: 3}
     fishR: {fileID: 21300000, guid: d71f8955b8eed864990150aa775d0c0f, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Pilotfish
-    FishZinger: 
+    FishZinger: Climbing to altitudes as high as 6 feet above sea level!
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: c719c5e991d4dd042a516c1a34cc9905, type: 3}
     fishR: {fileID: 21300000, guid: 267f6c378406a0a409fb3c3dfefa628c, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Plecostomaid
-    FishZinger: 
+    FishZinger: At your serfish, sir or mademoiselle.
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 86e760dcb6fdb714d9618af6c24c6941, type: 3}
     fishR: {fileID: 21300000, guid: 891de4692b16b2d46ac1446e7fc510be, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Swordfish
-    FishZinger: 
+    FishZinger: En-gillde!
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 3b11310be9e16a44c976161ce94713e5, type: 3}
     fishR: {fileID: 21300000, guid: 3fac3f0985021c44488aed0662f1e716, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Clownfish
-    FishZinger: 
+    FishZinger: She's on her break, what do you want?
     credit: Created by thelumiverse
     fishL: {fileID: 21300000, guid: 6a7dfd5f4cbeafa48ade02e123cee1dd, type: 3}
     fishR: {fileID: 21300000, guid: 0da62e5dc818f7a4d8b346f1fa03a92a, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Gar
-    FishZinger: You're telling me a gar licked this bread?!?!
+    FishZinger: You're telling me a gar licked this bread?
     credit: Created by Indrid Cain
     fishL: {fileID: 21300000, guid: fa0897bba5f4518478cdea0467cc89f1, type: 3}
     fishR: {fileID: 21300000, guid: 4d9d20af7970f8b4aad54a35a0eb1320, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Glamourpuss
-    FishZinger: 
+    FishZinger: Oouh, WORK it, diva!
     credit: Created by Sam
     fishL: {fileID: 21300000, guid: 8ad06ea21f3f85449aebc04dd49f02e8, type: 3}
     fishR: {fileID: 21300000, guid: 3d100dafbcfb7a3489e6b0fed57e96b7, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Grand Slamon
-    FishZinger: 
+    FishZinger: KABOOM!!!!!!!!!!!!!!!
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 998d6b60f9ad0dd4ba37e50511fb983c, type: 3}
     fishR: {fileID: 21300000, guid: 2bdc22b8014b6d74d9ce208f3c191b9d, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Nessa Fish
-    FishZinger: 
+    FishZinger: Younger sibling of the loch ness-a monster.
     credit: Created by Angel Osorio
     fishL: {fileID: 21300000, guid: 237569484e1f5dd4bb4227359688a48a, type: 3}
     fishR: {fileID: 21300000, guid: 1ff00fc038103f54bad407fb06f2e685, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Red Herringbone
-    FishZinger: 
+    FishZinger: EELementary, my dear Fishton.
     credit: Created by Annette Z.C. Foreman
     fishL: {fileID: 21300000, guid: 5fba1245e998f2240913f30081539f3b, type: 3}
     fishR: {fileID: 21300000, guid: 438d3b8d7c927d941b1e26343803bbbb, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Seahorse
-    FishZinger: 
+    FishZinger: His name is Tim.
     credit: Created by Braylin Schweitzer and Charleigh Bradfield
     fishL: {fileID: 21300000, guid: da3e9cefa396b2440bfebc2472c7aaa4, type: 3}
     fishR: {fileID: 21300000, guid: 6de845f8cfaaa69479f85dc75bb1c7c2, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Sharkcuteri
-    FishZinger: 
+    FishZinger: He's got camemberracuda and brie.
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 60c92d5cf0b46294f919a78403f5dcc0, type: 3}
     fishR: {fileID: 21300000, guid: 3ed2fab1269a55e4db678de4312defe4, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Sheepshead
-    FishZinger: 
+    FishZinger: What big teeth you have, my dear...
     credit: Created by Kody Schweitzer and Ansley Brown
     fishL: {fileID: 21300000, guid: 8e8943e6a80331b4e8c7a7d52faa149c, type: 3}
     fishR: {fileID: 21300000, guid: bfc046c8f98bfc9438c97a65b5ae0a1b, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Squard
-    FishZinger: 
+    FishZinger: Careful - it shoots squink when squartled.
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: e544361c614a6d842972e50c783a560f, type: 3}
     fishR: {fileID: 21300000, guid: 202150529007124458b8eba77fabcf6d, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Steelhead Trout
-    FishZinger: 
+    FishZinger: Your fish in shining armour.
     credit: Created by Kolby Hunt
     fishL: {fileID: 21300000, guid: 41456c8a5f0ca5f488085cb905659844, type: 3}
     fishR: {fileID: 21300000, guid: 6ede179d79a2bc242b47fcdc37812d6f, type: 3}
     fishC: {fileID: 21300000, guid: 604cd65ecdd429d4c854a936325d32da, type: 3}
   - FishName: Stink Ray
-    FishZinger: 
+    FishZinger: "Purchase the Smellivision DLC\u2122 to get a whiff!"
     credit: Created by Reagan Maulick
     fishL: {fileID: 21300000, guid: 3e939f2a1b1b08d45a462398dc337302, type: 3}
     fishR: {fileID: 21300000, guid: c765c7d52878bda4e81888c3ae2ea314, type: 3}
@@ -2089,7 +2089,7 @@ MonoBehaviour:
   maxWait: 5
   qteLength: 6
   fishNumber: 36
-  day2: 1
+  day2: 0
   fishCaught: 0
   dialogueSprite: {fileID: 3000399781586666295, guid: 525d130b2e92ecb4d876adf868152119,
     type: 3}
@@ -2103,6 +2103,7 @@ MonoBehaviour:
     type: 3}
   trigger: 0
   bossDialogue: 0
+  GameStatus: 0
   trig: {fileID: 0}
   shopTrigActive: 0
   selectedButton: 0
@@ -2113,7 +2114,7 @@ MonoBehaviour:
   AnimationSpeed: 0
   armsAnim: {fileID: 0}
   V1: {fileID: 22100000, guid: 0a5e92a84f9bf0947a0fcf3b9438adfe, type: 2}
-  V2: {fileID: 0}
+  V2: {fileID: 22100000, guid: 69ba13c713d2a9b4e9fc10eabcf86a94, type: 2}
 --- !u!114 &7308831195737702316
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -31,8 +31,6 @@ public class ShopScript : MonoBehaviour
             shop = gameObject;
         }
 
-        DontDestroyOnLoad(gameObject);
-
         pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
     }
@@ -99,6 +97,7 @@ public class ShopScript : MonoBehaviour
         {
             exes[butt].SetActive(true);
             fL.rod2 = true;
+            fL.AnimatorOverride(fL.V2, 2);
             fL.maxWait = 6;
         }
 

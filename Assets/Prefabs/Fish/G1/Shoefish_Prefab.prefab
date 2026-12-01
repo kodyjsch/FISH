@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 4f0b802ee90122f4d96e65103e377a5a, type: 3}
   counter: {fileID: 3950856932093318589, guid: cad383cbc62a87143b5dda855570da96, type: 3}
   fishName: Shoefish
-  zinger: 
+  zinger: So THAT'S where my other shoe went!
   minQTE: 1
   maxQTE: 3

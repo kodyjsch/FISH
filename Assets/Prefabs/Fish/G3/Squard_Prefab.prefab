@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 202150529007124458b8eba77fabcf6d, type: 3}
   counter: {fileID: 2142862579020276762, guid: b2fcd4c124d9ffb4f98155306b7be7ea, type: 3}
   fishName: Squard
-  zinger: 
+  zinger: Careful - it shoots squink when squartled.
   minQTE: 5
   maxQTE: 7

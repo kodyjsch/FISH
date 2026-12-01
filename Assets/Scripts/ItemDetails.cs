@@ -18,6 +18,9 @@ public class ItemDetails : MonoBehaviour, ISelectHandler
 
     public TextMeshProUGUI displayText;
 
+    [SerializeField] private AudioSource bloop;
+    [SerializeField] private AudioSource nah;
+
     private void Start()
     {
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
@@ -31,11 +34,12 @@ public class ItemDetails : MonoBehaviour, ISelectHandler
         {
             if (fL.fishCaught < price)
             {
-                Debug.Log("brokie");
+                nah.Play();
                 return;
             }
             else
             {
+                bloop.Play();
                 shop.ButtonEffect(buttonIndex);
                 fL.fishCaught = fL.fishCaught - price;
                 bought = true;

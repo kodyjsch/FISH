@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 5cbb263815c943b4398e372167e4808f, type: 3}
   counter: {fileID: 1847104800767427632, guid: f4f3441ba5157c74c8210946bf9ffe6a, type: 3}
   fishName: Dogfish
-  zinger: 
+  zinger: Woof :D
   minQTE: 7
   maxQTE: 9

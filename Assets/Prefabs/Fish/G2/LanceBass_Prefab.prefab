@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: cd1591d84b0b8da47adfb2aa61495c8f, type: 3}
   counter: {fileID: 1384877093600726214, guid: 3066819c0bccb6542a778e5dcceb80c8, type: 3}
   fishName: Lance Bass
-  zinger: 
+  zinger: It ain't no lie, baby, buoy, buoy, buoy!
   minQTE: 5
   maxQTE: 7

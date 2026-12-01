@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 1ff00fc038103f54bad407fb06f2e685, type: 3}
   counter: {fileID: 2103153118526528631, guid: 4d29ffce0f8e6de45a56f6d577768826, type: 3}
   fishName: Nessa
-  zinger: 
+  zinger: Younger sibling of the loch ness-a monster.
   minQTE: 3
   maxQTE: 5
