@@ -102,7 +102,6 @@ public class DialogueManager : MonoBehaviour
         spriteBounce.SetTrigger("Bounce");
 
         ContinueStory();
-
     }
 
 

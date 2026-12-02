@@ -94,6 +94,7 @@ public class SplashTrigger : MonoBehaviour
 
         if (other.CompareTag("Manmer"))
         {
+            aS.Play();
             Instantiate(fList.dialogueSplash);
             mA = true;
             Destroy(bob);
@@ -106,14 +107,14 @@ public class SplashTrigger : MonoBehaviour
                 secondTut.SetActive(true);
             }
 
+            aS.Play();
             fList.fishCaught = fList.fishCaught + 1;
             fD = other.GetComponent<FishDetails>();
             destroy = true;
             sF.spawn(fD.counter);
 
             if (fList.firstCatch[fRet.chosenFish] == false)
-            {
-                aS.Play();
+            {                
                 fList.firstCatch[fRet.chosenFish] = true;
                 SplashSprite.sprite = fD.splash;
                 Name.text = fD.fishName;

@@ -2,19 +2,20 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Stay : MonoBehaviour
+public class ShopStay : MonoBehaviour
 {
-    private static GameObject gameObj;
+    public static ShopStay shop;
 
-    void Start()
+    void Awake()
     {
-        if(gameObj == null)
+        if(shop == null)
         {
-            gameObj = this.gameObject;
+            shop = this;
             DontDestroyOnLoad(gameObject);
+
         } else
         {
-            Destroy(gameObj);
+            DestroyImmediate(gameObject);
         }
         
     }

@@ -22,6 +22,6 @@ public class GameOver : MonoBehaviour
     {
         FList = GameObject.FindWithTag("list");
         Destroy(FList);
-        SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene("IslandScene");
     }
 }

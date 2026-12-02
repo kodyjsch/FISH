@@ -53,7 +53,6 @@ public class PauseMenu : MonoBehaviour
         }
         fL.ShopTrig(true);
         caster.SetActive(true);
-        fL.selectedButton = 0;
         Time.timeScale = 1f;          
         isPaused = false;
     }

@@ -72,7 +72,7 @@ public class FishList : MonoBehaviour
     {
         if(list != null)
         {
-            Destroy(gameObject);
+            DestroyImmediate(gameObject);
         } else
         {
             list = gameObject;
@@ -91,11 +91,18 @@ public class FishList : MonoBehaviour
 
         AnimationSpeed = 3;
 
+        trig = GameObject.FindWithTag("ShopTrigger");
         ShopTrig(false);
     }
 
     private void Update()
     {
+
+        if(trig == null)
+        {
+            GameObject trigHolder = GameObject.Find("ShopManager");
+            trig = trigHolder.transform.Find("ShopTrigger").gameObject;
+        }
 
         if(armsAnim == null)
         {
@@ -135,8 +142,9 @@ public class FishList : MonoBehaviour
         }
 
         if(bossDialogue == false)
-        {
+        {            
             SetObjects();
+            ShopTrig(false);
         }
 
     }

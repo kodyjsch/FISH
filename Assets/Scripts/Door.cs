@@ -41,7 +41,6 @@ public class Door : MonoBehaviour
                 SceneManager.LoadScene("Transition");
             } else
             {
-                fL.ShopTrig(false);
                 fL.dialogueSprite = fL.merman;
                 fL.dialogueSplash = fL.mermanSplash;
                 fL.fishCaught = 0;

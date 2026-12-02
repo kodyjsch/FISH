@@ -13,8 +13,6 @@ public class ShopScript : MonoBehaviour
     private PauseMenu pM;
     private FishList fL;
 
-    private static GameObject shop;
-
     [SerializeField] private TextMeshProUGUI currency;
 
     private bool butt0 = false;
@@ -23,14 +21,6 @@ public class ShopScript : MonoBehaviour
 
     private void Start()
     {
-        if(shop != null)
-        {
-            Destroy(gameObject);
-        } else
-        {
-            shop = gameObject;
-        }
-
         pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
     }
