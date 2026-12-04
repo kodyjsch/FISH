@@ -122,6 +122,6 @@ MonoBehaviour:
   splash: {fileID: 21300000, guid: 3ed2fab1269a55e4db678de4312defe4, type: 3}
   counter: {fileID: 6742776145177912861, guid: 70331a5eb5e2abd4c81d2a4cb0229bff, type: 3}
   fishName: Sharkcuteri
-  zinger: Presenting a lovely spread of cheeses like camemberracuda and brie.
+  zinger: He's got camemberracuda and brie.
   minQTE: 7
   maxQTE: 9

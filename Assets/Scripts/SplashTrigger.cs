@@ -45,11 +45,9 @@ public class SplashTrigger : MonoBehaviour
     }
 
     private void Update()
-    {
-        
+    {      
 
-
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.Return))
         {
 
             if (screen.activeInHierarchy)
@@ -85,7 +83,7 @@ public class SplashTrigger : MonoBehaviour
     }
 
     private void OnTriggerEnter(Collider other)
-    {
+    {        
 
         if (plFish.reel.isPlaying)
         {
@@ -101,6 +99,9 @@ public class SplashTrigger : MonoBehaviour
         }
         else if (other.CompareTag("fish") && destroy == false)
         {
+            fRet.rb.velocity *= 0.05f;
+            fRet.speed = 10;
+
             if(second == false && fList.day2 == false)
             {
                 second = true;
@@ -108,7 +109,6 @@ public class SplashTrigger : MonoBehaviour
             }
 
             aS.Play();
-            fList.fishCaught = fList.fishCaught + 1;
             fD = other.GetComponent<FishDetails>();
             destroy = true;
             sF.spawn(fD.counter);
@@ -131,6 +131,7 @@ public class SplashTrigger : MonoBehaviour
         {
             if(fRet.sad == true)
             {
+                fRet.speed = 15;
                 destroy = true;
                 StartCoroutine(killFish());
             }
@@ -140,7 +141,7 @@ public class SplashTrigger : MonoBehaviour
 
     IEnumerator killFish()
     {
-        yield return new WaitForSeconds(2.5f);
+        yield return new WaitForSeconds(1.5f);
         Destroy(bob);
         if (plFish.reel.isPlaying)
         {

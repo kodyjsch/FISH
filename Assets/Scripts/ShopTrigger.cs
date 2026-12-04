@@ -9,6 +9,7 @@ public class ShopTrigger : MonoBehaviour
     [SerializeField] private GameObject floatingText;
     private PauseMenu pM;
     private GameObject caster;
+    private PlayerFishing pF;
 
     private void Start()
     {
@@ -46,8 +47,13 @@ public class ShopTrigger : MonoBehaviour
             caster = GameObject.FindWithTag("caster");
         }
 
+        if(pF == null)
+        {
+            pF = caster.GetComponent<PlayerFishing>();
+        }
 
-        if (Input.GetKeyDown(KeyCode.Return) && inRange == true)
+
+        if (Input.GetKeyDown(KeyCode.Return) && inRange == true && pF.casted == false)
         {
             shopUI.SetActive(true);
             pM.Pause(false);

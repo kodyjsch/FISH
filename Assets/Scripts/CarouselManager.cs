@@ -90,7 +90,7 @@ public class CarouselManager : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.Backspace))
+        if (Input.GetKeyDown(KeyCode.Return))
         {
             scroll.SetActive(true);
             carousel.SetActive(false);

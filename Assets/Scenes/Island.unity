@@ -5446,7 +5446,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1359288428
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5920,6 +5920,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5615778480084434636, guid: a88e9fa2745322744bb456a95c6d7aa6,
+        type: 3}
+      propertyPath: m_text
+      value: ENTER to return to list view
       objectReference: {fileID: 0}
     - target: {fileID: 8179484569045814455, guid: a88e9fa2745322744bb456a95c6d7aa6,
         type: 3}
@@ -8306,7 +8311,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4285215001
+    rgba: 4278211839
   m_fontColor: {r: 1, g: 0.33132625, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3

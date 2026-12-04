@@ -43,6 +43,15 @@ public class PauseMenu : MonoBehaviour
                 Pause(true);
             }
         }
+
+        if(Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Backspace))
+        {
+            if (isPaused)
+            {
+                Resume();
+            }
+        }
+
     }
 
     public void Resume()

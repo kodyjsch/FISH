@@ -107,7 +107,7 @@ public class QTEText : MonoBehaviour
                 qS.correct++;
                 StartCoroutine(updateOrder());
             }
-            else if (Input.anyKeyDown && !Input.GetKeyDown(keys[target]) && !Input.GetKeyDown(KeyCode.W) && !Input.GetKeyDown(KeyCode.A) && !Input.GetKeyDown(KeyCode.S) && !Input.GetKeyDown(KeyCode.D))
+            else if (Input.anyKeyDown && !Input.GetKeyDown(keys[target]) && !Input.GetKeyDown(KeyCode.W) && !Input.GetKeyDown(KeyCode.A) && !Input.GetKeyDown(KeyCode.S) && !Input.GetKeyDown(KeyCode.D) && !Input.GetKeyDown(KeyCode.Space) && !Input.GetMouseButtonDown(0) && !Input.GetKeyDown(KeyCode.Tab))
             {
                 bad.Play();
                 tried = true;

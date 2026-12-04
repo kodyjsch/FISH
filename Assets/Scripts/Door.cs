@@ -26,11 +26,11 @@ public class Door : MonoBehaviour
         if(fL.fishCaught >= 5)
         {
             enough = true;
-            fishText.text = (fL.fishCaught + "/5 Fish needed.\nPress ENTER to end the day.");
+            fishText.text = (fL.fishCaught + "<color=#006880>/5 Fish needed.\n\nPress ENTER to end the day.</color>");
         } else
         {
             enough = false;
-            fishText.text = (fL.fishCaught + "/5 Fish needed.");
+            fishText.text = (fL.fishCaught + "<color=#FF5400>/5 Fish needed.</color>");
         }
 
         if(Input.GetKeyDown(KeyCode.Return) && inside == true && enough == true)
@@ -43,6 +43,7 @@ public class Door : MonoBehaviour
             {
                 fL.dialogueSprite = fL.merman;
                 fL.dialogueSplash = fL.mermanSplash;
+                fL.ShopTrig(false);
                 fL.fishCaught = 0;
                 SceneManager.LoadScene("Transition");
             }            

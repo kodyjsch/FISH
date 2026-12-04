@@ -6,7 +6,7 @@ using UnityEngine;
 public class FishReturn : MonoBehaviour
 {
     private GameObject pole;
-    private Rigidbody rb;
+    public Rigidbody rb;
     public float speed = 20;
 
     public bool ret;
@@ -95,7 +95,7 @@ public class FishReturn : MonoBehaviour
         Instantiate(QTESys, transform.position, Quaternion.identity);
     }
 
-    void Update()
+    void FixedUpdate()
     {
 
         if (ret == true)

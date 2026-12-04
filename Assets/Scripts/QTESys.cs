@@ -103,6 +103,7 @@ public class QTESys : MonoBehaviour
     {
         QTE.SetTrigger("Win");
         yield return new WaitForSeconds(1.5f);
+        fL.fishCaught = fL.fishCaught + 1;
         fR.LineReturn();
         Destroy(holder);
     }

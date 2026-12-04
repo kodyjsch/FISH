@@ -35,7 +35,7 @@ public class ShopScript : MonoBehaviour
         currency.text = ("Current Fish: " + fL.fishCaught);
 
 
-        if (Input.GetKeyDown(KeyCode.Backspace))
+        if (Input.GetKeyDown(KeyCode.Backspace) || Input.GetKeyDown(KeyCode.Escape))
         {
             pM.Resume();
             pM.dialogue = false;
