@@ -5,9 +5,11 @@ using UnityEngine.SceneManagement;
 
 public class OpenGame : MonoBehaviour
 {
+
+    [SerializeField] private GameObject transition;
     public void playGame()
     {
-        SceneManager.LoadScene("Island");
+        StartCoroutine(startGame());
     }
 
     public void Endless()
@@ -22,5 +24,12 @@ public class OpenGame : MonoBehaviour
     public void die()
     {
         Application.Quit();
+    }
+
+    private IEnumerator startGame()
+    {
+        transition.SetActive(true);
+        yield return new WaitForSeconds(1.267f);
+        SceneManager.LoadScene("Island");
     }
 }

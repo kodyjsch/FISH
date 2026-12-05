@@ -49,7 +49,7 @@ public class DialogueManager : MonoBehaviour
     private void Update()
     {
 
-        if (DialoguePanel == null)
+        if (DialoguePanel == null && fL.inScene == true)
         {
             DialoguePanel = GameObject.FindWithTag("dialogue");
             dialogueText = GameObject.FindWithTag("text").GetComponent<TextMeshProUGUI>();

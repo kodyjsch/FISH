@@ -8,6 +8,8 @@ public class Door : MonoBehaviour
 {
     [SerializeField] private GameObject textCanvas;
     [SerializeField] private TextMeshProUGUI fishText;
+
+    [SerializeField] private GameObject transOut;
     private FishList fL;
     private GameObject shop;
 
@@ -37,15 +39,18 @@ public class Door : MonoBehaviour
         {
             if(fL.day2 == false)
             {
+                fL.inScene = false;
                 fL.fishCaught = fL.fishCaught - 5;
-                SceneManager.LoadScene("Transition");
+                StartCoroutine(islandTrans());
+
             } else
             {
+                fL.inScene = false;
                 fL.dialogueSprite = fL.merman;
                 fL.dialogueSplash = fL.mermanSplash;
                 fL.ShopTrig(false);
                 fL.fishCaught = 0;
-                SceneManager.LoadScene("Transition");
+                StartCoroutine(islandTrans());
             }            
         }
 
@@ -67,5 +72,13 @@ public class Door : MonoBehaviour
             textCanvas.SetActive(false);
             inside = false;
         }
+    }
+
+    private IEnumerator islandTrans()
+    {
+        textCanvas.SetActive(false);
+        transOut.SetActive(true);
+        yield return new WaitForSeconds(0.55f);
+        SceneManager.LoadScene("Transition");
     }
 }

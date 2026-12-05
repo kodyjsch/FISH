@@ -68,6 +68,8 @@ public class FishList : MonoBehaviour
 
     private int setNum = 0;
 
+    public bool inScene = true;
+
     private void Start()
     {
         if(list != null)
@@ -98,13 +100,13 @@ public class FishList : MonoBehaviour
     private void Update()
     {
 
-        if(trig == null)
+        if(trig == null && inScene == true)
         {
             GameObject trigHolder = GameObject.Find("ShopManager");
             trig = trigHolder.transform.Find("ShopTrigger").gameObject;
         }
 
-        if(armsAnim == null)
+        if(armsAnim == null && inScene == true)
         {
             armsAnim = GameObject.Find("Arms").GetComponent<Animator>();
 
