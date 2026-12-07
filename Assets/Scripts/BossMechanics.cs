@@ -14,25 +14,34 @@ public class BossMechanics : MonoBehaviour
     [SerializeField] private TextMeshProUGUI fishCount;
     [SerializeField] private Image mermanSprite;
     [SerializeField] private Sprite[] mermanSprites;
+    [SerializeField] private GameObject Out;
     public GameObject[] fullHearts;
     public GameObject[] brokenHearts;
     private int lifeLeft = 0;
     private bool won;
 
     private FishList fL;
+    [SerializeField] private AudioSource fishFrenzy;
 
     [SerializeField] private TextAsset loseGloat;
     [SerializeField] private TextAsset winDespair;
     private DialogueManager dM;
+    private PauseMenu pM;
 
     private void Start()
     {
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
         dM = GameObject.FindWithTag("list").GetComponent<DialogueManager>();
+        pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
     }
 
     private void Update()
     {
+        if (fL.GameStatus != 0 && pM.isPaused == false)
+        {
+            StartCoroutine(Trans());
+        }
+
         if (won == true)
             return;
 
@@ -61,8 +70,6 @@ public class BossMechanics : MonoBehaviour
         {
             StartCoroutine(LoseGame());
         }
-
-        
     }
 
     public void LoseALife()
@@ -74,6 +81,7 @@ public class BossMechanics : MonoBehaviour
 
     IEnumerator LoseGame()
     {
+        fishFrenzy.Stop();
         GameObject caster = GameObject.FindWithTag("caster");
         caster.SetActive(false);
         mermanSprite.sprite = mermanSprites[0];
@@ -84,6 +92,7 @@ public class BossMechanics : MonoBehaviour
 
     IEnumerator WinGame()
     {
+        fishFrenzy.Stop();
         GameObject caster = GameObject.FindWithTag("caster");
         caster.SetActive(false);
         mermanSprite.sprite = mermanSprites[1];
@@ -92,6 +101,22 @@ public class BossMechanics : MonoBehaviour
         fL.GameStatus = 2;
     }
 
+    private IEnumerator Trans()
+    {
+        Out.SetActive(true);
+        fL.inScene = false;
+        yield return new WaitForSeconds(0.85f);
+        if (fL.GameStatus == 1)
+        {
+            fL.GameStatus = 0;
+            SceneManager.LoadScene("Game Over");
 
+        }
+        else if (fL.GameStatus == 2)
+        {
+            Destroy(fL);
+            SceneManager.LoadScene("Win");
+        }
+    }
 
 }

@@ -7,6 +7,7 @@ public class GameOver : MonoBehaviour
 {
     private FishList fL;
     private GameObject FList;
+    [SerializeField] private GameObject Out;
 
     private void Start()
     {
@@ -14,8 +15,7 @@ public class GameOver : MonoBehaviour
     }
     public void TryAgain()
     {
-        fL.fishCaught = 0;
-        SceneManager.LoadScene("Boss");
+        StartCoroutine(again());
     }
 
     public void Quit()
@@ -23,5 +23,14 @@ public class GameOver : MonoBehaviour
         FList = GameObject.FindWithTag("list");
         Destroy(FList);
         SceneManager.LoadScene("IslandScene");
+    }
+
+    private IEnumerator again()
+    {
+        Out.SetActive(true);
+        yield return new WaitForSeconds(1.267f);
+        fL.fishCaught = 0;
+        fL.inScene = true;
+        SceneManager.LoadScene("Boss");
     }
 }

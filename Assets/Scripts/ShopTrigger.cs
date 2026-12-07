@@ -10,12 +10,18 @@ public class ShopTrigger : MonoBehaviour
     private PauseMenu pM;
     private GameObject caster;
     private PlayerFishing pF;
+    private Music mP;
+
+    public bool shopMan;
 
     private void Start()
     {
+        shopMan = false;
         inRange = false;
         shopUI.SetActive(false);
         pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
+        mP = GameObject.FindWithTag("music").GetComponent<Music>();
+
     }
 
     private void OnTriggerEnter(Collider other)
@@ -36,7 +42,12 @@ public class ShopTrigger : MonoBehaviour
         {
             floatingText.SetActive(false);
             inRange = false;
-            caster.SetActive(true);
+            
+            if(shopMan == false)
+            {
+               caster.SetActive(true);
+            }
+            
         }
     }
 
@@ -52,9 +63,15 @@ public class ShopTrigger : MonoBehaviour
             pF = caster.GetComponent<PlayerFishing>();
         }
 
+        if(mP == null)
+        {
+            mP = GameObject.FindWithTag("music").GetComponent<Music>();
+        }
+
 
         if (Input.GetKeyDown(KeyCode.Return) && inRange == true && pF.casted == false)
         {
+            mP.mainLoop.Pause();
             shopUI.SetActive(true);
             pM.Pause(false);
             pM.dialogue = true;

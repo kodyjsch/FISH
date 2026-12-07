@@ -20,6 +20,9 @@ public class ItemDetails : MonoBehaviour, ISelectHandler
 
     [SerializeField] private AudioSource bloop;
     [SerializeField] private AudioSource nah;
+    [SerializeField] private ShopTrigger sT;
+
+    [SerializeField] private GameObject shopBloop;
 
     private void Start()
     {
@@ -39,10 +42,13 @@ public class ItemDetails : MonoBehaviour, ISelectHandler
             }
             else
             {
+                sT.shopMan = false;
                 bloop.Play();
                 shop.ButtonEffect(buttonIndex);
                 fL.fishCaught = fL.fishCaught - price;
                 bought = true;
+                shopBloop.SetActive(false);
+                shopBloop.SetActive(true);
             }
         }
     }

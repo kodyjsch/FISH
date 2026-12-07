@@ -26,4 +26,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Endless.unity
     guid: 9c8cb742bc3ef0a4fa6398e923aeb2c6
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 6fc8531fb6c1de240a790e6578b0edce
   m_configObjects: {}

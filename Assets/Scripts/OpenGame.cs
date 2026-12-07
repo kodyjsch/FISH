@@ -14,16 +14,22 @@ public class OpenGame : MonoBehaviour
 
     public void Endless()
     {
-
+        SceneManager.LoadScene("Endless");
     }
+
     public void credits()
     {
-
+        SceneManager.LoadScene("Credits");
     }
 
     public void die()
     {
         Application.Quit();
+    }
+
+    public void MM()
+    {
+        SceneManager.LoadScene("IslandScene");
     }
 
     private IEnumerator startGame()

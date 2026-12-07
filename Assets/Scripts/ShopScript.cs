@@ -12,6 +12,10 @@ public class ShopScript : MonoBehaviour
     [SerializeField] private GameObject[] exes;
     private PauseMenu pM;
     private FishList fL;
+    private Music mP;
+
+    private bool splash;
+    [SerializeField] private AudioSource fishSplash;
 
     [SerializeField] private TextMeshProUGUI currency;
 
@@ -23,6 +27,7 @@ public class ShopScript : MonoBehaviour
     {
         pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
+        mP = GameObject.FindWithTag("music").GetComponent<Music>();
     }
 
     private void OnEnable()
@@ -39,6 +44,12 @@ public class ShopScript : MonoBehaviour
         {
             pM.Resume();
             pM.dialogue = false;
+            mP.mainLoop.UnPause();
+            if(splash == true)
+            {
+                splash = false;
+                fishSplash.Play();
+            }
             gameObject.SetActive(false);
         }
 
@@ -81,6 +92,7 @@ public class ShopScript : MonoBehaviour
             fL.AnimatorOverride(fL.V1, 1);
             fL.rod1 = true;
             fL.maxWait = 11;
+            splash = true;
         }
 
         if(butt == 1)
@@ -89,6 +101,7 @@ public class ShopScript : MonoBehaviour
             fL.rod2 = true;
             fL.AnimatorOverride(fL.V2, 2);
             fL.maxWait = 6;
+            splash = true;
         }
 
         if (butt == 2)
@@ -98,6 +111,7 @@ public class ShopScript : MonoBehaviour
             fL.AnimationSpeed = 2;
             fL.qteLength = 4f;
             fL.rb = fL.puffer;
+            splash = true;
         }
 
         if (butt == 3)
@@ -106,6 +120,7 @@ public class ShopScript : MonoBehaviour
             fL.AnimationSpeed = 1;
             fL.qteLength = 6f;
             fL.rb = fL.disco;
+            splash = true;
         }
 
         if (butt == 4)
@@ -114,13 +129,15 @@ public class ShopScript : MonoBehaviour
             fL.hat1 = true;
             butt4 = true;
             exes[butt].SetActive(true);
+            splash = true;
         }
 
         if (butt == 5)
         {
             fL.fishNumber = fL.fishPrefabs.Count;
             fL.hat2 = true;
-            exes[butt].SetActive(true);            
+            exes[butt].SetActive(true);
+            splash = true;
         }
     }
 }

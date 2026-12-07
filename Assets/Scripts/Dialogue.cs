@@ -21,6 +21,7 @@ public class DialogueManager : MonoBehaviour
 
     private PauseMenu pM;
     private FishList fL;
+    private PlayerFishing pF;
     private bool isPlaying;
     private static DialogueManager instance;
 
@@ -41,6 +42,7 @@ public class DialogueManager : MonoBehaviour
 
         pM = GameObject.FindWithTag("list").GetComponent<PauseMenu>();
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
+        pF = GameObject.Find("Caster").GetComponent<PlayerFishing>();
         isPlaying = false;
 
         choicesText = new TextMeshProUGUI[choices.Length];
@@ -122,6 +124,8 @@ public class DialogueManager : MonoBehaviour
         {
             fL.ShopTrig(true);
         }
+
+        pF.casted = false;
     }
 
     private void ContinueStory()

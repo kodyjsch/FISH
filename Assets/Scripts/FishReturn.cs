@@ -7,7 +7,7 @@ public class FishReturn : MonoBehaviour
 {
     private GameObject pole;
     public Rigidbody rb;
-    public float speed = 20;
+    public float speed;
 
     public bool ret;
     public bool fish;
@@ -79,6 +79,7 @@ public class FishReturn : MonoBehaviour
     public void LineReturn()
     {
         ret = true;
+        speed = 50;
 
         if(tut == null && boss == null)
         {

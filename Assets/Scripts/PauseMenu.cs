@@ -10,6 +10,7 @@ public class PauseMenu : MonoBehaviour
 
     private GameObject caster;
     private FishList fL;
+    private Music mP;
 
     public bool isPaused = false;
     public bool dialogue = false;

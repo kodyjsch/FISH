@@ -70,6 +70,9 @@ public class FishList : MonoBehaviour
 
     public bool inScene = true;
 
+    public string dayCount = "Day One";
+    public bool tutOver;
+
     private void Start()
     {
         if(list != null)
@@ -93,8 +96,12 @@ public class FishList : MonoBehaviour
 
         AnimationSpeed = 3;
 
-        trig = GameObject.FindWithTag("ShopTrigger");
-        ShopTrig(false);
+        if(day2 == false)
+        {
+            trig = GameObject.FindWithTag("ShopTrigger");
+            ShopTrig(false);
+        }
+        
     }
 
     private void Update()
@@ -122,25 +129,17 @@ public class FishList : MonoBehaviour
 
         if(trigger == true)
         {
-            if(bossDialogue == false)
-            {
-                if(GameStatus == 1)
-                {
-                    GameStatus = 0;
-                    SceneManager.LoadScene("Game Over");
-
-                } else if(GameStatus == 2)
-                {
-                    SceneManager.LoadScene("Win");
-                }
-                               
-
-            } else if (day2 == true)
+            if (day2 == true)
             {
                 bossDialogue = false;
+                fishCaught = 0;
+
+            } else if (day2 == false)
+            {
+                tutOver = true;
             }
 
-            trigger = false;
+                trigger = false;
         }
 
         if(bossDialogue == false)

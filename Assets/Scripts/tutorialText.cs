@@ -17,13 +17,15 @@ public class tutorialText : MonoBehaviour
     public bool ready = false;
     private bool final = false;
 
+    [SerializeField] private GameObject dC;
+
     private void Start()
     {
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();
 
         if(fL.day2 == true)
         {
-            Destroy(gameObject);
+            DestroyImmediate(gameObject);
         }
 
         StartCoroutine(started());
@@ -31,6 +33,7 @@ public class tutorialText : MonoBehaviour
 
     IEnumerator started()
     {
+        dC.SetActive(false);
         yield return new WaitForSeconds(3.0f);
 
         for (int i = 0; i < ((TutorialLines.Count) - 1); i++)
