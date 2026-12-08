@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ShopTrigger : MonoBehaviour
 {
@@ -53,7 +54,12 @@ public class ShopTrigger : MonoBehaviour
 
     private void Update()
     {
-        if(caster == null)
+        if (SceneManager.GetActiveScene().name == "Win")
+        {
+            Destroy(gameObject);
+        }
+
+        if (caster == null)
         {
             caster = GameObject.FindWithTag("caster");
         }
