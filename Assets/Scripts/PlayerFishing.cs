@@ -19,6 +19,8 @@ public class PlayerFishing : MonoBehaviour
 
     public FishDetails fD;
 
+    public bool ssUP;
+
     private void Start()
     {
         fL = GameObject.FindWithTag("list").GetComponent<FishList>();

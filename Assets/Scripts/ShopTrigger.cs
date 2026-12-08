@@ -69,7 +69,7 @@ public class ShopTrigger : MonoBehaviour
         }
 
 
-        if (Input.GetKeyDown(KeyCode.Return) && inRange == true && pF.casted == false)
+        if (Input.GetKeyDown(KeyCode.Return) && inRange == true && pF.casted == false && pF.ssUP == false)
         {
             mP.mainLoop.Pause();
             shopUI.SetActive(true);

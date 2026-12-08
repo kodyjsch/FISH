@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 797567d205cd1ad4f9d4f477ece2d97c, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 0c81dd54026dce64f8c81d683c5f7e02, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -5296,7 +5296,7 @@ Light:
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Color: {r: 1, g: 0.67058825, b: 0.50980395, a: 1}
   m_Intensity: 1
   m_Range: 10
   m_SpotAngle: 30

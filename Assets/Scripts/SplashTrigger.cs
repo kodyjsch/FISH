@@ -58,6 +58,7 @@ public class SplashTrigger : MonoBehaviour
                 screen.SetActive(false);
                 destroy = false;
                 StartCoroutine(Cast());
+                plFish.ssUP = false;
             }
 
             if(mA == true)
@@ -114,7 +115,8 @@ public class SplashTrigger : MonoBehaviour
             sF.spawn(fD.counter);
 
             if (fList.firstCatch[fRet.chosenFish] == false)
-            {                
+            {
+                plFish.ssUP = true;
                 fList.firstCatch[fRet.chosenFish] = true;
                 SplashSprite.sprite = fD.splash;
                 Name.text = fD.fishName;
