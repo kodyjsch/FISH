@@ -39,12 +39,18 @@ public class ShopScript : MonoBehaviour
     {
         currency.text = ("Current Fish: " + fL.fishCaught);
 
+        if(mP == null)
+        {
+            mP = GameObject.FindWithTag("music").GetComponent<Music>();
+        }
+
 
         if (Input.GetKeyDown(KeyCode.Backspace) || Input.GetKeyDown(KeyCode.Escape))
         {
             pM.Resume();
             pM.dialogue = false;
             mP.mainLoop.UnPause();
+
             if(splash == true)
             {
                 splash = false;
@@ -134,7 +140,7 @@ public class ShopScript : MonoBehaviour
 
         if (butt == 5)
         {
-            fL.fishNumber = fL.fishPrefabs.Count;
+            fL.fishNumber = (fL.fishPrefabs.Count - 1);
             fL.hat2 = true;
             exes[butt].SetActive(true);
             splash = true;

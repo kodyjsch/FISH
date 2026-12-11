@@ -137,6 +137,7 @@ public class FishList : MonoBehaviour
             } else if (day2 == false)
             {
                 tutOver = true;
+                fishCaught = 0;
             }
 
                 trigger = false;

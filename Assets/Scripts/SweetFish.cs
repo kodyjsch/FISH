@@ -30,6 +30,11 @@ public class SweetFish : MonoBehaviour
         {
             Destroy(gameObject);
         }
+
+        if (SceneManager.GetActiveScene().name == "Endless")
+        {
+            Destroy(gameObject);
+        }
     }
 
     private IEnumerator playSweetFish(float delay)

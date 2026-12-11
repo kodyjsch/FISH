@@ -45,7 +45,7 @@ public class CenterSelectedScroll : MonoBehaviour
 
         if(fL.hat2 == true && hatTwo == false)
         {
-            for(int i = 30; i < 42; i++)
+            for(int i = 30; i < 46; i++)
             {
                 buttons[i].SetActive(true);
             }
